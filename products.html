@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Asthavinay Electronic</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header solid">
+      <div class="container nav-container">
+        <a class="logo" href="index.html">Asthavinay Electronic</a>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html">Home</a>
+          <a href="products.html" class="active">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Product Catalog</p>
+          <h1>All Electronics Under One Roof</h1>
+          <p>Browse high-performance TVs, cooling solutions, industrial parts, wiring, and hard-to-find accessories.</p>
+        </div>
+      </section>
+
+      <section class="filters">
+        <div class="container filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="television">Televisions</button>
+          <button class="filter-btn" data-filter="cooling">Cooling</button>
+          <button class="filter-btn" data-filter="spares">AC Parts</button>
+          <button class="filter-btn" data-filter="machinery">Machinery</button>
+          <button class="filter-btn" data-filter="wiring">Wires & Pipes</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+      </section>
+
+      <section class="products-section">
+        <div class="container product-grid" id="productGrid">
+          <article class="product-card" data-category="television">
+            <img src="https://images.unsplash.com/photo-1470246973918-29a93221c455?auto=format&fit=crop&w=600&q=80" alt="4K LED TV" />
+            <div>
+              <h3>4K UHD LED TV</h3>
+              <p class="category">Television</p>
+              <p class="price">₹54,999</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="television">
+            <img src="https://images.unsplash.com/photo-1583430561739-37ef78c54d05?auto=format&fit=crop&w=600&q=80" alt="Compact TV" />
+            <div>
+              <h3>32" HD Smart TV</h3>
+              <p class="category">Television</p>
+              <p class="price">₹18,999</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cooling">
+            <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=600&q=80" alt="Tower cooler" />
+            <div>
+              <h3>Turbo Tower Cooler</h3>
+              <p class="category">Cooling</p>
+              <p class="price">₹12,499</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cooling">
+            <img src="https://images.unsplash.com/photo-1598965402089-897ce52e835e?auto=format&fit=crop&w=600&q=80" alt="Ceiling fan" />
+            <div>
+              <h3>Premium Ceiling Fan</h3>
+              <p class="category">Cooling</p>
+              <p class="price">₹3,499</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="spares">
+            <img src="https://images.unsplash.com/photo-1603732551658-5fabbafa84b5?auto=format&fit=crop&w=600&q=80" alt="AC Compressor" />
+            <div>
+              <h3>AC Compressor Kit</h3>
+              <p class="category">AC Parts</p>
+              <p class="price">₹9,800</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="spares">
+            <img src="https://images.unsplash.com/photo-1529429617124-aee711a70426?auto=format&fit=crop&w=600&q=80" alt="AC remote" />
+            <div>
+              <h3>Universal AC Remote</h3>
+              <p class="category">Accessories</p>
+              <p class="price">₹950</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="machinery">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Press machine" />
+            <div>
+              <h3>Hydraulic Press Machine</h3>
+              <p class="category">Machinery</p>
+              <p class="price">₹64,500</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="machinery">
+            <img src="https://images.unsplash.com/photo-1495555961974-82aee06b35e7?auto=format&fit=crop&w=600&q=80" alt="Heavy motor" />
+            <div>
+              <h3>Heavy-Duty Motor</h3>
+              <p class="category">Machinery</p>
+              <p class="price">₹22,400</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="wiring">
+            <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=600&q=80" alt="Copper wires" />
+            <div>
+              <h3>Pure Copper Wiring Set</h3>
+              <p class="category">Wires & Cables</p>
+              <p class="price">₹2,250</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="wiring">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=80" alt="PVC piping" />
+            <div>
+              <h3>PVC Conduit Pipes</h3>
+              <p class="category">Pipes</p>
+              <p class="price">₹1,650</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <img src="https://images.unsplash.com/photo-1518444080548-6959ee869f03?auto=format&fit=crop&w=600&q=80" alt="TV remote" />
+            <div>
+              <h3>Smart TV Remote</h3>
+              <p class="category">Accessories</p>
+              <p class="price">₹650</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <img src="https://images.unsplash.com/photo-1470246973918-29a93221c455?auto=format&fit=crop&w=600&q=80" alt="Set top box" />
+            <div>
+              <h3>Set-Top Box</h3>
+              <p class="category">Accessories</p>
+              <p class="price">₹1,499</p>
+              <button class="btn primary">Buy Now</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Asthavinay Electronic</h4>
+          <p>Your one-stop destination for every electronic spare and appliance.</p>
+        </div>
+        <div>
+          <h4>Need Help?</h4>
+          <p>Call / WhatsApp: +91 98765 43210</p>
+          <p>Email: support@asthavinayelectronic.com</p>
+        </div>
+        <div>
+          <h4>Store Hours</h4>
+          <p>Monday – Sunday</p>
+          <p>9:00 AM – 9:00 PM</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 Asthavinay Electronic.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
